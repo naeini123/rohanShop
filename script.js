@@ -23,15 +23,15 @@ function addToCart(productId, name, price) {
     saveCartToLocalStorage();
 
     // Fire AddToCart Pixel event with content_ids matching catalog feed
-    if (typeof fbq !== 'undefined') {
-        fbq('track', 'AddToCart', {
-            content_ids: [productId],
-            content_type: 'product',
-            contents: [{id: productId, quantity: 1}],
-            value: price,
-            currency: 'USD'
-        });
-    }
+    // if (typeof fbq !== 'undefined') {
+    //     fbq('track', 'AddToCart', {
+    //         content_ids: [productId],
+    //         content_type: 'product',
+    //         contents: [{id: productId, quantity: 1}],
+    //         value: price,
+    //         currency: 'USD'
+    //     });
+    // }
 }
 
 // Function to remove an item from the cart
